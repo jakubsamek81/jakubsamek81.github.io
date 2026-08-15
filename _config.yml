@@ -1,0 +1,10 @@
+title: "Jakub Samek"
+description: "Personal technical notes, articles, experiments, and project references."
+url: "https://jakubsamek81.github.io"
+baseurl: ""
+
+markdown: kramdown
+theme: minima
+
+header_pages:
+  - index.md
