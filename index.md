@@ -12,6 +12,7 @@ This site is a place to collect and gradually develop material related to softwa
 ## Main Areas
 
 - [Git and GitHub](sections/git-and-github.md)
+- [Markdown and GitHub Pages](sections/markdown-workflow.md)
 - [Development Environment](sections/development-environment.md)
 - [Programming Projects](sections/programming-projects.md)
 - [Astronomy](sections/astronomy.md)
