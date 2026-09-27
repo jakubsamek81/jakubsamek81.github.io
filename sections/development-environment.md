@@ -455,12 +455,13 @@ using the following command:
 To compile and run a program from Visual Studio Code, the `launch.json`
 and `tasks.json` files are also needed in the `.vscode` folder.
 
-Hint: new file add using following icon
-![[Pasted image 20260926212129.png]]
+Hint: new file add using following icon.
+
+![New file icon in the Visual Studio Code Explorer view](20260926212129.png)
 
 Otherwise terminal could have problem to find new file and compile it.
 
-![[Pasted image 20260926212231.png]]
+![Terminal error when a newly added source file cannot be found or compiled](20260926212231.png)
 
 ### 11.1 VS Code setup for web/Markdown development
 

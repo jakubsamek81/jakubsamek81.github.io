@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "97ff6dd86b57a8c9",
+        "id": "43ea91072dea8f77",
         "type": "tabs",
         "children": [
           {
-            "id": "e0b2e61784cf63c2",
+            "id": "42145f4d31a6c9b3",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "_site/Pasted image 20260926212231.png"
+                "file": "sections/development-environment.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260926212231"
+              "icon": "lucide-file",
+              "title": "development-environment"
             }
           }
         ]
@@ -159,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_site/Pasted image 20260926212231.png",
+                "file": "sections/development-environment.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -167,13 +169,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "60c92c46785c0f0d",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "copilot-agent",
+              "title": "Copilot Agent"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 511.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,50 +195,56 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "e0b2e61784cf63c2",
+  "active": "60c92c46785c0f0d",
   "lastOpenFiles": [
-    "_site/Pasted image 20260926212129.png",
+    "_site/sections/20260926212231.png",
+    "_site/sections/20260926212129.png",
+    "sections/20260926212231.png",
+    "sections/20260926212129.png",
+    "_site/copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.html",
+    "copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.md",
+    "20260926212129.png",
     "sections/development-environment.md",
-    "sections/markdown-workflow.md",
-    "_site/Pasted image 20260926212231.png",
-    "Pasted image 20260926212231.png",
-    "Pasted image 20260926212129.png",
-    "_site/sections/development-environment.html",
+    "_site/copilot/skills/openartifacts-publish/themes/research-memo.md",
+    "_site/copilot/skills/openartifacts-publish/themes/research-memo.html",
+    "_site/copilot/skills/openartifacts-publish/themes",
+    "_site/copilot/skills/openartifacts-publish/SKILL.html",
+    "_site/copilot/skills/openartifacts-publish/openartifacts-publish.sh",
+    "_site/copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
+    "_site/copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
+    "_site/copilot/skills/openartifacts-publish",
+    "copilot/skills/openartifacts-publish/SKILL.md",
+    "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
+    "copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
+    "copilot/skills/openartifacts-publish/themes/research-memo.md",
+    "_site/20260926212129.png",
     "_site/sections/development-environment.md",
+    "_site/20260926212231.png",
+    "20260926212231.png",
     "sections/git-and-github.md",
-    "index.md",
     "sections/astronomy.md",
+    "_site/sections/markdown-workflow.md",
+    "_site/development-environment.md",
+    "Pasted image 20260926212129.png",
+    "_site/Pasted image 20260926212129 - kopie.png",
     "sections/programming-projects.md",
+    "index.md",
+    "sections/markdown-workflow.md",
     "sections/physics.md",
     "sections/mathematics.md",
-    "sections/BC57F21.tmp",
-    "sections/BC5EA08.tmp",
     "copilot/skills/obsidian-bases/SKILL.md",
-    "_site/copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.html",
     "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",
     "sections/physics - kopie.md",
-    "_site/copilot/copilot-conversations/Add_section_markdown-workflow@20260829_171849.html",
-    "_site/copilot/copilot-conversations",
     "copilot/copilot-conversations/Add_section_markdown-workflow@20260829_171849.md",
-    "copilot/copilot-conversations",
-    "_site/feed.xml",
-    "_site/index.html",
-    "_site/programming-projects/index.html",
-    "_site/assets/minima-social-icons.svg",
     "_site/sections/git-and-github.md",
     "_site/copilot/skills/obsidian-markdown/references/PROPERTIES.md",
     "_site/copilot/skills/obsidian-markdown/references/EMBEDS.md",
     "_site/copilot/skills/obsidian-markdown/references/CALLOUTS.md",
     "_site/copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
-    "_site/copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "_site/copilot/skills/json-canvas/references/EXAMPLES.md",
-    "copilot/skills/obsidian-cli/SKILL.md",
-    "copilot/skills/json-canvas/SKILL.md",
-    "copilot/skills/json-canvas/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md"
+    "_site/copilot/skills/obsidian-bases/references/EXAMPLES.md"
   ]
 }
