@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "a232239185e7a4d7",
+        "id": "97ff6dd86b57a8c9",
         "type": "tabs",
         "children": [
           {
-            "id": "78b3f768af6ce071",
+            "id": "e0b2e61784cf63c2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "sections/markdown-workflow.md",
-                "mode": "source",
-                "source": false
+                "file": "_site/Pasted image 20260926212231.png"
               },
-              "icon": "lucide-file",
-              "title": "markdown-workflow"
+              "icon": "lucide-image",
+              "title": "Pasted image 20260926212231"
             }
           }
         ]
@@ -161,41 +159,21 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "sections/git-and-github.md",
-                "followCursor": false,
+                "file": "_site/Pasted image 20260926212231.png",
+                "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "c2da8c566babf785",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-chat-view",
-              "state": {},
-              "icon": "message-square",
-              "title": "Copilot (Quick Chat)"
-            }
-          },
-          {
-            "id": "967f8347bee0d8b8",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 471.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,22 +183,31 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "copilot:Open Copilot Agent Chat": false
+      "bases:Create new base": false
     }
   },
-  "active": "78b3f768af6ce071",
+  "active": "e0b2e61784cf63c2",
   "lastOpenFiles": [
+    "_site/Pasted image 20260926212129.png",
     "sections/development-environment.md",
+    "sections/markdown-workflow.md",
+    "_site/Pasted image 20260926212231.png",
+    "Pasted image 20260926212231.png",
+    "Pasted image 20260926212129.png",
+    "_site/sections/development-environment.html",
+    "_site/sections/development-environment.md",
+    "sections/git-and-github.md",
+    "index.md",
+    "sections/astronomy.md",
+    "sections/programming-projects.md",
     "sections/physics.md",
     "sections/mathematics.md",
-    "sections/astronomy.md",
-    "sections/markdown-workflow.md",
-    "index.md",
+    "sections/BC57F21.tmp",
+    "sections/BC5EA08.tmp",
+    "copilot/skills/obsidian-bases/SKILL.md",
     "_site/copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.html",
     "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",
     "sections/physics - kopie.md",
-    "sections/git-and-github.md",
     "_site/copilot/copilot-conversations/Add_section_markdown-workflow@20260829_171849.html",
     "_site/copilot/copilot-conversations",
     "copilot/copilot-conversations/Add_section_markdown-workflow@20260829_171849.md",
@@ -228,9 +215,6 @@
     "_site/feed.xml",
     "_site/index.html",
     "_site/programming-projects/index.html",
-    "_site/programming-projects",
-    "_site/physics/index.html",
-    "_site/physics",
     "_site/assets/minima-social-icons.svg",
     "_site/sections/git-and-github.md",
     "_site/copilot/skills/obsidian-markdown/references/PROPERTIES.md",
@@ -242,11 +226,7 @@
     "copilot/skills/obsidian-cli/SKILL.md",
     "copilot/skills/json-canvas/SKILL.md",
     "copilot/skills/json-canvas/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
-    "copilot/skills/obsidian-markdown/SKILL.md",
-    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
-    "copilot/skills/obsidian-markdown/references/EMBEDS.md"
+    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md"
   ]
 }
