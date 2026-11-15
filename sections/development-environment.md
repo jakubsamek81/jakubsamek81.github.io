@@ -4,6 +4,8 @@ This document describes the practical workflow I use to prepare a
 development environment for Git, C/C++, Eclipse, Visual Studio Code,
 Markdown/web development, and GitHub-based workflows.
 
+A document describing [Python virtual environments (`venv`) can be found here.](sections/development-environment/python_venv)
+
 ## 1. Browser-based web development with `github.dev`
 
 GitHub provides a lightweight web-based version of the Visual Studio
@@ -164,7 +166,11 @@ drag-and-drop file copying):
 ``` bash
 sudo apt-get install open-vm-tools-desktop
 ```
-
+##Increase Ubuntu Disk Size (VMware workstation)
+Virtual Machine Settings -> Hard Disk -> Expand
+Ubuntu -> Termina -> sudo -s -> password -> sudo apt install gparted -y
+gparted
+Section resize and confirm
 ## 6. Update Ubuntu
 
 Before installing development tools, update the package lists and
@@ -457,11 +463,11 @@ and `tasks.json` files are also needed in the `.vscode` folder.
 
 Hint: new file add using following icon.
 
-![New file icon in the Visual Studio Code Explorer view](20260926212129.png)
+![New file icon in the Visual Studio Code Explorer view](sections/development-environment/20260926212129.png)
 
 Otherwise terminal could have problem to find new file and compile it.
 
-![Terminal error when a newly added source file cannot be found or compiled](20260926212231.png)
+![Terminal error when a newly added source file cannot be found or compiled](sections/development-environment/20260926212231.png)
 
 ### 11.1 VS Code setup for web/Markdown development
 
@@ -539,6 +545,27 @@ App Center -> PyCharm -> Install
 
 This can be used when Python development is performed in PyCharm instead
 of Visual Studio Code.
+
+Set interpreter
+Settings (CTRL + ALT + S) -> add interpreter
+
+Virtual environment venv
+Pycharm -> terminal
+Windows:
+python -m venv venv
+./venv/Scripts/activate
+MAC / Linux
+python3 -m venv venv
+source ./venv/bin/active
+
+## 14. Ollama
+
+install according web instruction
+
+ollama run llama2
+\bye
+
+ollama list
 
 ## 14. Initial verification checklist
 

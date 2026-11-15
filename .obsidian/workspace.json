@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sections/development-environment.md",
+                "file": "sections/git-and-github.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "development-environment"
+              "title": "git-and-github"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "copilot",
+                "query": "tag:#nested",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "sections/development-environment.md",
+                "file": "sections/Astronomy/EN History of calendar.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 511.5
+    "width": 307.9000244140625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,52 +199,55 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "60c92c46785c0f0d",
+  "active": "42145f4d31a6c9b3",
   "lastOpenFiles": [
+    "index.md",
+    "sections/development-environment.md",
+    "sections/links_and_leferences_in_md_and_html.md",
+    "_site/sections/development-environment/python_venv.md",
+    "_site/sections/development-environment/python_venv.html",
+    "sections/development-environment/python_venv.md",
+    "_site/sections/development-environment/20260926212231.png",
+    "_site/sections/development-environment/20260926212129.png",
+    "_site/sections/development-environment",
+    "sections/development-environment/20260926212129.png",
+    "sections/development-environment/20260926212231.png",
+    "sections/Astronomy/CZ Podzimní obloha.md",
+    "sections/development-environment",
+    "sections/Astronomy/CZ Hvězdný vývoj.md",
+    "sections/Astronomy/CZ Historie kalendáře.md",
+    "sections/markdown-workflow.md",
+    "sections/astronomy.md",
+    "_site/sections/links_and_leferences_in_md_and_html.html",
+    "_site/sections/links_and_leferences_in_md_and_html.md",
+    "_site/sections/Astronomy/CZ Podzimní obloha.html",
+    "_site/sections/Astronomy/CZ Hvězdný vývoj.html",
+    "_site/sections/markdown-workflow.md",
+    "_site/sections/development-environment.md",
     "_site/sections/20260926212231.png",
+    "_site/sections/Astronomy/CZ Historie kalendáře.md",
+    "_site/sections/Astronomy/EN History of calendar.md",
     "_site/sections/20260926212129.png",
-    "sections/20260926212231.png",
-    "sections/20260926212129.png",
-    "_site/copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.html",
+    "sections/programming-projects.md",
+    "sections/git-and-github.md",
+    "sections/Astronomy/EN History of calendar.md",
+    "_site/assets/minima-social-icons.svg",
+    "_site/sections/Astronomy/EN History of calendar.html",
+    "_site/sections/Astronomy/Untitled.md",
+    "_site/sections/Astronomy/Untitled.html",
+    "_site/sections/Astronomy/CZ Historie kalendáře.html",
+    "_site/sections/Astronomy/Historie kalendáře.md",
+    "_site/sections/Astronomy/Historie kalendáře.html",
+    "_site/sections/git-and-github.md",
+    "Untitled.canvas",
+    "_site/Untitled.canvas",
+    "sections/mathematics.md",
     "copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.md",
     "20260926212129.png",
-    "sections/development-environment.md",
     "_site/copilot/skills/openartifacts-publish/themes/research-memo.md",
-    "_site/copilot/skills/openartifacts-publish/themes/research-memo.html",
-    "_site/copilot/skills/openartifacts-publish/themes",
-    "_site/copilot/skills/openartifacts-publish/SKILL.html",
-    "_site/copilot/skills/openartifacts-publish/openartifacts-publish.sh",
-    "_site/copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
-    "_site/copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
-    "_site/copilot/skills/openartifacts-publish",
     "copilot/skills/openartifacts-publish/SKILL.md",
-    "copilot/skills/openartifacts-publish/openartifacts-publish.ps1",
-    "copilot/skills/openartifacts-publish/openartifacts-publish.cmd",
     "copilot/skills/openartifacts-publish/themes/research-memo.md",
     "_site/20260926212129.png",
-    "_site/sections/development-environment.md",
-    "_site/20260926212231.png",
-    "20260926212231.png",
-    "sections/git-and-github.md",
-    "sections/astronomy.md",
-    "_site/sections/markdown-workflow.md",
-    "_site/development-environment.md",
-    "Pasted image 20260926212129.png",
-    "_site/Pasted image 20260926212129 - kopie.png",
-    "sections/programming-projects.md",
-    "index.md",
-    "sections/markdown-workflow.md",
-    "sections/physics.md",
-    "sections/mathematics.md",
-    "copilot/skills/obsidian-bases/SKILL.md",
-    "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",
-    "sections/physics - kopie.md",
-    "copilot/copilot-conversations/Add_section_markdown-workflow@20260829_171849.md",
-    "_site/sections/git-and-github.md",
-    "_site/copilot/skills/obsidian-markdown/references/PROPERTIES.md",
-    "_site/copilot/skills/obsidian-markdown/references/EMBEDS.md",
-    "_site/copilot/skills/obsidian-markdown/references/CALLOUTS.md",
-    "_site/copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
-    "_site/copilot/skills/obsidian-bases/references/EXAMPLES.md"
+    "_site/20260926212231.png"
   ]
 }

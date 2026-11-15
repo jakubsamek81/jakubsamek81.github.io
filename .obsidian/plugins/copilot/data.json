@@ -318,7 +318,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": null,
+  "lastShownStartupVersion": "4.0.20",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -367,7 +367,7 @@
     "debugFullFrames": true,
     "notificationSound": true,
     "notificationSoundId": "piano",
-    "welcomeDismissed": false,
+    "welcomeDismissed": true,
     "skills": {
       "folder": "copilot/skills"
     },
@@ -401,7 +401,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/big-pickle",
-        "displayName": "OpenCode Zen/Big Pickle"
+        "displayName": "OpenCode/Big Pickle"
       },
       "configuredModelId": "a854e44e-c9de-4e92-b2ba-1675f01f2c25",
       "configuredAt": 1788020767027
@@ -409,26 +409,8 @@
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
-        "id": "opencode/ling-3.0-flash-fin-free",
-        "displayName": "OpenCode Zen/Ling 3.0 Flash Fin Free"
-      },
-      "configuredModelId": "32194839-13f3-44f1-b979-ab1ecf52270f",
-      "configuredAt": 1788020767031
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
-        "id": "opencode/nemotron-3-ultra-free",
-        "displayName": "OpenCode Zen/Nemotron 3 Ultra Free"
-      },
-      "configuredModelId": "fed06563-3b9b-4762-b8e7-d87e83541eee",
-      "configuredAt": 1788020767033
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
         "id": "opencode/nemotron-3.5-lightning-free",
-        "displayName": "OpenCode Zen/Nemotron 3.5 Lightning Free"
+        "displayName": "OpenCode/Nemotron 3.5 Lightning Free"
       },
       "configuredModelId": "c5342a29-320c-47b7-81af-fbbc06c94e53",
       "configuredAt": 1788020767034
@@ -436,17 +418,8 @@
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
-        "id": "opencode/longcat-2.5-preview-free",
-        "displayName": "OpenCode Zen/LongCat 2.5 Preview Free"
-      },
-      "configuredModelId": "b75a1df4-9354-4800-8e8d-c06719993930",
-      "configuredAt": 1790517481305
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
         "id": "opencode/mimo-v2.6-flash-free",
-        "displayName": "OpenCode Zen/MiMo-V2.6-Flash Free"
+        "displayName": "OpenCode/MiMo-V2.6-Flash Free"
       },
       "configuredModelId": "6069d176-64a3-4f91-ab7d-740a76c5020d",
       "configuredAt": 1790517481307
@@ -454,27 +427,89 @@
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
-        "id": "opencode/muse-spark-1.3-contributor-free",
-        "displayName": "OpenCode Zen/Muse Spark 1.3 Free"
+        "id": "opencode/beam-free",
+        "displayName": "OpenCode/Beam Free"
       },
-      "configuredModelId": "965c1f42-d839-45a5-8fce-1c013b8401d5",
-      "configuredAt": 1790517481307
+      "configuredModelId": "ed15e229-7959-48ce-b420-aa6fe9dc93b5",
+      "configuredAt": 1792334248834
     },
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
-        "id": "opencode/space-bunny-free",
-        "displayName": "OpenCode Zen/Space Bunny Free"
+        "id": "opencode/deepseek-v4.1-flash-free",
+        "displayName": "OpenCode/DeepSeek V4.1 Flash Free"
       },
-      "configuredModelId": "3f99768b-1ae5-4f4f-b365-ed43ddf084ea",
-      "configuredAt": 1790517481308
+      "configuredModelId": "a19ce41b-7c93-4a74-b533-81d61d4377c7",
+      "configuredAt": 1792334248837
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/glm-5.3-flash-free",
+        "displayName": "OpenCode/GLM-5.3-Flash Free"
+      },
+      "configuredModelId": "b986b8ae-15ae-403e-9cbf-2ab14c5561b0",
+      "configuredAt": 1792334248838
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/nemotron-3.5-super-vl-free",
+        "displayName": "OpenCode/Nemotron 3.5 Super VL Free"
+      },
+      "configuredModelId": "81ca76bb-e981-4760-ad8e-cb9b75351d52",
+      "configuredAt": 1792334248840
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/flint-40b-free",
+        "displayName": "OpenCode/Flint 40B Free"
+      },
+      "configuredModelId": "6ed82ff1-a43b-4477-80c6-8d1f98f3d6e2",
+      "configuredAt": 1792908878120
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/iceman-free",
+        "displayName": "OpenCode/Iceman Free"
+      },
+      "configuredModelId": "c623d0cc-a2e1-4ea8-ac35-dec27001080b",
+      "configuredAt": 1794750937282
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/inkling-2-small-free",
+        "displayName": "OpenCode/Inkling 2 Small Free"
+      },
+      "configuredModelId": "dee67a96-4d2b-4674-95a4-47dd506f2a62",
+      "configuredAt": 1794750937283
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/longcat-2.5-free",
+        "displayName": "OpenCode/LongCat 2.5 Free"
+      },
+      "configuredModelId": "9ea8cf8f-060f-40cf-9e7f-c493bf923169",
+      "configuredAt": 1794750937283
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/minimax-m3.1-flash-free",
+        "displayName": "OpenCode/MiniMax M3.1 Flash Free"
+      },
+      "configuredModelId": "1c9506f6-d8e1-4875-a627-724c2ecdcd37",
+      "configuredAt": 1794750937283
     }
   ],
   "backends": {
     "opencode": {
       "enabledModels": [
-        "a854e44e-c9de-4e92-b2ba-1675f01f2c25",
-        "32194839-13f3-44f1-b979-ab1ecf52270f"
+        "a854e44e-c9de-4e92-b2ba-1675f01f2c25"
       ]
     }
   },
@@ -501,34 +536,12 @@
         }
       },
       {
-        "id": "kimi-k2.6",
-        "displayName": "Kimi K2.6",
-        "description": "Good for long-running reasoning tasks.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 262144
-        }
-      },
-      {
         "id": "glm-5.2",
         "displayName": "GLM-5.2",
         "description": "A frontier open-weight model.",
         "toolCall": true,
         "reasoning": true,
-        "reasoningEfforts": [
-          "none",
-          "high"
-        ],
+        "reasoningEfforts": [],
         "modalities": {
           "input": [
             "text"
@@ -568,28 +581,6 @@
         "toolCall": true,
         "reasoning": true,
         "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      {
-        "id": "deepseek-v4-flash-0731",
-        "displayName": "DeepSeek V4 Flash 0731",
-        "description": "The July 2026 DeepSeek V4 Flash snapshot: fast, cheap, and broadly capable.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [
-          "none",
-          "high"
-        ],
         "modalities": {
           "input": [
             "text"
