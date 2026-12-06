@@ -30,7 +30,7 @@
   "defaultSaveFolder": "copilot/copilot-conversations",
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
-  "autoAddActiveContentToContext": true,
+  "autoAttachActiveNote": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -318,14 +318,17 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": "4.0.20",
+  "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
   "enableSelfHostMode": false,
   "enableMiyo": false,
-  "enableMiyoSearchSkill": false,
+  "enableMiyoSearchSkill": true,
   "miyoSearchAll": false,
+  "miyoExtraSearchFolders": [],
+  "miyoSearchMaxResults": 20,
+  "miyoSearchMaxVariants": 2,
   "relevantNotesLiveUpdate": true,
   "miyoServerUrl": "",
   "selfHostSearchProvider": "firecrawl",
@@ -334,7 +337,7 @@
   "parallelApiKey": "",
   "exaApiKey": "",
   "supadataApiKey": "",
-  "docProcessorBackend": "plus",
+  "enableMiyoDocumentProcessing": false,
   "enableLexicalBoosts": true,
   "suggestedDefaultCommands": false,
   "autonomousAgentEnabledToolIds": [
@@ -365,17 +368,17 @@
     "activeBackend": "opencode",
     "backends": {},
     "debugFullFrames": true,
+    "offerFeedbackCards": true,
     "notificationSound": true,
     "notificationSoundId": "piano",
-    "welcomeDismissed": true,
     "skills": {
       "folder": "copilot/skills"
     },
     "deviceProfiles": {
       "a546f596-429e-45cd-b5ee-f0b8f4639313": {
         "opencode": {
-          "binaryPath": "C:\\Users\\jakub\\.obsidian-copilot\\opencode\\1.18.31\\bin\\opencode.exe",
-          "binaryVersion": "1.18.31",
+          "binaryPath": "C:\\Users\\jakub\\.obsidian-copilot\\opencode\\2.2.7\\bin\\opencode.exe",
+          "binaryVersion": "2.2.7",
           "binarySource": "managed",
           "probeSessionId": "ses_fb1e16be7ffegJaOPBPos9Vh85"
         }
@@ -401,7 +404,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/big-pickle",
-        "displayName": "OpenCode/Big Pickle"
+        "displayName": "opencode/Big Pickle"
       },
       "configuredModelId": "a854e44e-c9de-4e92-b2ba-1675f01f2c25",
       "configuredAt": 1788020767027
@@ -410,7 +413,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/nemotron-3.5-lightning-free",
-        "displayName": "OpenCode/Nemotron 3.5 Lightning Free"
+        "displayName": "opencode/Nemotron 3.5 Lightning Free"
       },
       "configuredModelId": "c5342a29-320c-47b7-81af-fbbc06c94e53",
       "configuredAt": 1788020767034
@@ -419,7 +422,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/mimo-v2.6-flash-free",
-        "displayName": "OpenCode/MiMo-V2.6-Flash Free"
+        "displayName": "opencode/MiMo-V2.6-Flash Free"
       },
       "configuredModelId": "6069d176-64a3-4f91-ab7d-740a76c5020d",
       "configuredAt": 1790517481307
@@ -428,7 +431,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/beam-free",
-        "displayName": "OpenCode/Beam Free"
+        "displayName": "opencode/Beam Free"
       },
       "configuredModelId": "ed15e229-7959-48ce-b420-aa6fe9dc93b5",
       "configuredAt": 1792334248834
@@ -437,7 +440,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
-        "displayName": "OpenCode/DeepSeek V4.1 Flash Free"
+        "displayName": "opencode/DeepSeek V4.1 Flash Free"
       },
       "configuredModelId": "a19ce41b-7c93-4a74-b533-81d61d4377c7",
       "configuredAt": 1792334248837
@@ -446,7 +449,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/glm-5.3-flash-free",
-        "displayName": "OpenCode/GLM-5.3-Flash Free"
+        "displayName": "opencode/GLM-5.3-Flash Free"
       },
       "configuredModelId": "b986b8ae-15ae-403e-9cbf-2ab14c5561b0",
       "configuredAt": 1792334248838
@@ -455,7 +458,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/nemotron-3.5-super-vl-free",
-        "displayName": "OpenCode/Nemotron 3.5 Super VL Free"
+        "displayName": "opencode/Nemotron 3.5 Super VL Free"
       },
       "configuredModelId": "81ca76bb-e981-4760-ad8e-cb9b75351d52",
       "configuredAt": 1792334248840
@@ -464,7 +467,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/flint-40b-free",
-        "displayName": "OpenCode/Flint 40B Free"
+        "displayName": "opencode/Flint 40B Free"
       },
       "configuredModelId": "6ed82ff1-a43b-4477-80c6-8d1f98f3d6e2",
       "configuredAt": 1792908878120
@@ -473,7 +476,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/iceman-free",
-        "displayName": "OpenCode/Iceman Free"
+        "displayName": "opencode/Iceman Free"
       },
       "configuredModelId": "c623d0cc-a2e1-4ea8-ac35-dec27001080b",
       "configuredAt": 1794750937282
@@ -482,7 +485,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/inkling-2-small-free",
-        "displayName": "OpenCode/Inkling 2 Small Free"
+        "displayName": "opencode/Inkling 2 Small Free"
       },
       "configuredModelId": "dee67a96-4d2b-4674-95a4-47dd506f2a62",
       "configuredAt": 1794750937283
@@ -491,7 +494,7 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/longcat-2.5-free",
-        "displayName": "OpenCode/LongCat 2.5 Free"
+        "displayName": "opencode/LongCat 2.5 Free"
       },
       "configuredModelId": "9ea8cf8f-060f-40cf-9e7f-c493bf923169",
       "configuredAt": 1794750937283
@@ -500,10 +503,19 @@
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
         "id": "opencode/minimax-m3.1-flash-free",
-        "displayName": "OpenCode/MiniMax M3.1 Flash Free"
+        "displayName": "opencode/MiniMax M3.1 Flash Free"
       },
       "configuredModelId": "1c9506f6-d8e1-4875-a627-724c2ecdcd37",
       "configuredAt": 1794750937283
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
+      },
+      "configuredModelId": "e09252f1-f86e-4515-b255-0912321a8945",
+      "configuredAt": 1794828579435
     }
   ],
   "backends": {
@@ -655,17 +667,18 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
+  "connectors": [],
+  "customConnectors": [],
+  "autoAddActiveContentToContext": true,
+  "docProcessorBackend": "plus",
   "autonomousAgentMaxIterations": 4,
   "autoIncludeTextSelection": false,
   "autoAddSelectionToContext": false,
   "_keychainVaultId": "490706fa",
-  "settingsVersion": 14,
+  "settingsVersion": 16,
   "miyoConnectionMode": "local"
 }

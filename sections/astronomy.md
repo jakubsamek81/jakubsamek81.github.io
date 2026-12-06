@@ -3,7 +3,8 @@ layout: page
 title: Astronomy
 permalink: /astronomy/
 ---
-
 # Astronomy
 
-This section will contain notes, articles, observations, and references related to astronomy.
+[Podzimní obloha](sections/astronomy/cz_podzimni_obloha)
+
+

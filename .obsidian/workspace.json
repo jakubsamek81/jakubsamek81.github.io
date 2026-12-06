@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sections/git-and-github.md",
+                "file": "sections/astronomy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "git-and-github"
+              "title": "astronomy"
+            }
+          },
+          {
+            "id": "a1145e09bb52e29e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "sections/programming-projects.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "programming-projects"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -177,7 +192,7 @@
               "type": "copilot-agent-chat-view",
               "state": {},
               "icon": "copilot-agent",
-              "title": "Copilot Agent"
+              "title": "Copilot Agent Chat"
             }
           }
         ],
@@ -199,54 +214,54 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "42145f4d31a6c9b3",
+  "active": "a1145e09bb52e29e",
   "lastOpenFiles": [
     "index.md",
-    "sections/development-environment.md",
-    "sections/links_and_leferences_in_md_and_html.md",
-    "_site/sections/development-environment/python_venv.md",
-    "_site/sections/development-environment/python_venv.html",
+    "sections/astronomy/cz_podzimni_obloha.md",
     "sections/development-environment/python_venv.md",
+    "sections/development-environment.md",
+    "sections/markdown-workflow.md",
+    "sections/mathematics.md",
+    "sections/physics.md",
+    "sections/programming-projects.md",
+    "sections/links_and_leferences_in_md_and_html.md",
+    "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",
+    "copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.md",
+    "sections/astronomy.md",
+    "_site/sections/Astronomy/EN History of calendar.md",
+    "_site/sections/Astronomy/EN History of calendar.html",
+    "_site/sections/Astronomy/cz_zimni_obloha.md",
+    "_site/sections/Astronomy/cz_zimni_obloha.html",
+    "_site/sections/Astronomy/cz_podzimni_obloha.md",
+    "_site/sections/Astronomy/cz_podzimni_obloha.html",
+    "_site/sections/Astronomy/CZ Hvězdný vývoj.md",
+    "_site/sections/astronomy/EN History of calendar.md",
+    "_site/sections/astronomy/EN History of calendar.html",
+    "_site/sections/astronomy/cz_zimni_obloha.md",
+    "_site/sections/astronomy/cz_zimni_obloha.html",
+    "_site/sections/astronomy/cz_podzimni_obloha.md",
+    "_site/sections/astronomy/cz_podzimni_obloha.html",
+    "_site/sections/astronomy/CZ Hvězdný vývoj.md",
+    "_site/sections/astronomy/CZ Hvězdný vývoj.html",
+    "_site/sections/astronomy/CZ Historie kalendáře.md",
+    "_site/sections/astronomy/CZ Historie kalendáře.html",
+    "_site/sections/astronomy",
+    "sections/git-and-github.md",
+    "Untitled.canvas",
+    "sections/astronomy/cz_zimni_obloha.md",
+    "copilot/skills/json-canvas/SKILL.md",
+    "copilot/skills/json-canvas/LICENSE",
+    "copilot/skills/json-canvas/references/EXAMPLES.md",
+    "copilot/skills/obsidian-bases/SKILL.md",
     "_site/sections/development-environment/20260926212231.png",
     "_site/sections/development-environment/20260926212129.png",
-    "_site/sections/development-environment",
     "sections/development-environment/20260926212129.png",
     "sections/development-environment/20260926212231.png",
-    "sections/Astronomy/CZ Podzimní obloha.md",
-    "sections/development-environment",
-    "sections/Astronomy/CZ Hvězdný vývoj.md",
-    "sections/Astronomy/CZ Historie kalendáře.md",
-    "sections/markdown-workflow.md",
-    "sections/astronomy.md",
-    "_site/sections/links_and_leferences_in_md_and_html.html",
-    "_site/sections/links_and_leferences_in_md_and_html.md",
-    "_site/sections/Astronomy/CZ Podzimní obloha.html",
-    "_site/sections/Astronomy/CZ Hvězdný vývoj.html",
-    "_site/sections/markdown-workflow.md",
-    "_site/sections/development-environment.md",
     "_site/sections/20260926212231.png",
-    "_site/sections/Astronomy/CZ Historie kalendáře.md",
-    "_site/sections/Astronomy/EN History of calendar.md",
     "_site/sections/20260926212129.png",
-    "sections/programming-projects.md",
-    "sections/git-and-github.md",
-    "sections/Astronomy/EN History of calendar.md",
     "_site/assets/minima-social-icons.svg",
-    "_site/sections/Astronomy/EN History of calendar.html",
-    "_site/sections/Astronomy/Untitled.md",
-    "_site/sections/Astronomy/Untitled.html",
-    "_site/sections/Astronomy/CZ Historie kalendáře.html",
-    "_site/sections/Astronomy/Historie kalendáře.md",
-    "_site/sections/Astronomy/Historie kalendáře.html",
-    "_site/sections/git-and-github.md",
-    "Untitled.canvas",
     "_site/Untitled.canvas",
-    "sections/mathematics.md",
-    "copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.md",
     "20260926212129.png",
-    "_site/copilot/skills/openartifacts-publish/themes/research-memo.md",
-    "copilot/skills/openartifacts-publish/SKILL.md",
-    "copilot/skills/openartifacts-publish/themes/research-memo.md",
     "_site/20260926212129.png",
     "_site/20260926212231.png"
   ]

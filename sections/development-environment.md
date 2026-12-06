@@ -6,6 +6,7 @@ Markdown/web development, and GitHub-based workflows.
 
 A document describing [Python virtual environments (`venv`) can be found here.](sections/development-environment/python_venv)
 
+There is also possibility to use Windows Subsystem for Linus. Search the internet for "windows wsl".
 ## 1. Browser-based web development with `github.dev`
 
 GitHub provides a lightweight web-based version of the Visual Studio
