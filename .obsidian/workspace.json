@@ -217,8 +217,9 @@
   "active": "a1145e09bb52e29e",
   "lastOpenFiles": [
     "sections/astronomy/cz_podzimni_obloha.md",
-    "sections/development-environment.md",
     "index.md",
+    "sections/development-environment/python_venv.md",
+    "sections/development-environment.md",
     "sections/astronomy/EN History of calendar.md",
     "sections/astronomy/cz_zimni_obloha.md",
     "sections/astronomy.md",
@@ -227,7 +228,6 @@
     "sections/links_and_leferences_in_md_and_html.md",
     "sections/mathematics.md",
     "sections/programming-projects.md",
-    "sections/development-environment/python_venv.md",
     "sections/physics.md",
     "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",
     "copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.md",
