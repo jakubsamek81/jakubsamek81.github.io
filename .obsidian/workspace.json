@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sections/astronomy/cz_podzimni_obloha.md",
+                "file": "index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cz_podzimni_obloha"
+              "title": "index"
             }
           }
         ],
@@ -216,16 +216,19 @@
   },
   "active": "a1145e09bb52e29e",
   "lastOpenFiles": [
-    "index.md",
     "sections/astronomy/cz_podzimni_obloha.md",
+    "sections/development-environment.md",
+    "index.md",
+    "sections/astronomy/EN History of calendar.md",
+    "sections/astronomy/cz_zimni_obloha.md",
     "sections/astronomy.md",
+    "copilot/skills/json-canvas/references/EXAMPLES.md",
+    "sections/markdown-workflow.md",
+    "sections/links_and_leferences_in_md_and_html.md",
+    "sections/mathematics.md",
     "sections/programming-projects.md",
     "sections/development-environment/python_venv.md",
-    "sections/development-environment.md",
-    "sections/markdown-workflow.md",
-    "sections/mathematics.md",
     "sections/physics.md",
-    "sections/links_and_leferences_in_md_and_html.md",
     "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",
     "copilot/copilot-conversations/agent__add_picture_20260926212129_into_the_md_document@20260927_160154.md",
     "_site/sections/Astronomy/EN History of calendar.md",
@@ -248,11 +251,8 @@
     "_site/sections/astronomy",
     "sections/git-and-github.md",
     "Untitled.canvas",
-    "sections/astronomy/cz_zimni_obloha.md",
     "copilot/skills/json-canvas/SKILL.md",
     "copilot/skills/json-canvas/LICENSE",
-    "copilot/skills/json-canvas/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/SKILL.md",
     "_site/sections/development-environment/20260926212231.png",
     "_site/sections/development-environment/20260926212129.png",
     "sections/development-environment/20260926212129.png",
