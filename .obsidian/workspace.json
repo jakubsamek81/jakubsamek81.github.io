@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sections/markdown-workflow.md",
+                "file": "sections/development-environment/python_venv.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "markdown-workflow"
+              "title": "python_venv"
             }
           }
         ],
@@ -228,23 +228,23 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "c1961b191c9047c1",
+  "active": "6d609eb16b07a5fc",
   "lastOpenFiles": [
-    "sections/astronomy.md",
     "index.md",
-    "sections/astronomy/cz_podzimni_obloha.md",
-    "sections/astronomy/cz_zimni_obloha.md",
+    "sections/astronomy.md",
+    "sections/development-environment.md",
+    "sections/markdown-workflow.md",
     "sections/git-and-github.md",
+    "sections/links_and_leferences_in_md_and_html.md",
+    "sections/astronomy/cz_podzimni_obloha.md",
+    "sections/development-environment/python_venv.md",
+    "sections/astronomy/cz_zimni_obloha.md",
     "().md",
     "_site/().md",
     "_site/().html",
-    "sections/development-environment.md",
-    "sections/development-environment/python_venv.md",
     "sections/programming-projects.md",
     "sections/astronomy/EN History of calendar.md",
     "copilot/skills/json-canvas/references/EXAMPLES.md",
-    "sections/markdown-workflow.md",
-    "sections/links_and_leferences_in_md_and_html.md",
     "sections/mathematics.md",
     "sections/physics.md",
     "copilot/copilot-conversations/agent__make_reference_on_index@20260829_182707.md",

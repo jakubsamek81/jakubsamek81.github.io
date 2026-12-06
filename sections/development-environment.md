@@ -4,7 +4,7 @@ This document describes the practical workflow I use to prepare a
 development environment for Git, C/C++, Eclipse, Visual Studio Code,
 Markdown/web development, and GitHub-based workflows.
 
-A document describing [Python virtual environments (`venv`) can be found here.](sections/development-environment/python_venv)
+A document describing [Python virtual environments (`venv`) can be found here.](development-environment/python_venv)
 
 There is also possibility to use Windows Subsystem for Linus. Search the internet for "windows wsl".
 ## 1. Browser-based web development with `github.dev`
