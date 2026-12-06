@@ -78,6 +78,5 @@ Tento příběh si můžeme při pohledu na podzimní oblohu představit jako ce
 
 Algol se tradičně spojuje s hlavou Medúzy, kterou Perseus drží. Její proměnlivá jasnost dodává příběhu další zajímavý astronomický rozměr.
 
-
 Ekliptikálními souhvězdími na podzimní obloze jsou: Ryby (jarní bod), Vodnář, Beran (hvězda Hamal)
 
