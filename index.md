@@ -18,7 +18,7 @@ This site is a place to collect and gradually develop material related to softwa
 	- [Python virtual environments (`venv`) ](sections/development-environment/python_venv)
 - [Programming Projects](sections/programming-projects.md)
 - [Astronomy](sections/astronomy.md)
-	- [Podzimní obloha](sections/astronomy/cz_podzimni_obloha.md)
+	- [Podzimní obloha](sections/astronomy/cz_podzimni_obloha)
 - [Physics](sections/physics.md)
 - [Mathematics](sections/mathematics.md)
 
