@@ -366,7 +366,11 @@
   "agentMode": {
     "byok": {},
     "activeBackend": "opencode",
-    "backends": {},
+    "backends": {
+      "opencode": {
+        "defaultMode": "default"
+      }
+    },
     "debugFullFrames": true,
     "offerFeedbackCards": true,
     "notificationSound": true,
@@ -381,6 +385,14 @@
           "binaryVersion": "2.2.7",
           "binarySource": "managed",
           "probeSessionId": "ses_fb1e16be7ffegJaOPBPos9Vh85"
+        }
+      },
+      "03cc8399-41a6-4ba4-a2d7-df5a61e78d57": {
+        "opencode": {
+          "binaryPath": "C:\\Users\\jakub\\.obsidian-copilot\\opencode\\2.2.7\\bin\\opencode.exe",
+          "binaryVersion": "2.2.7",
+          "binarySource": "managed",
+          "probeSessionId": "ses_dad9c6407ffeFkFXRPqgN1vZ7f"
         }
       }
     }
@@ -430,29 +442,11 @@
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
-        "id": "opencode/beam-free",
-        "displayName": "opencode/Beam Free"
-      },
-      "configuredModelId": "ed15e229-7959-48ce-b420-aa6fe9dc93b5",
-      "configuredAt": 1792334248834
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
         "displayName": "opencode/DeepSeek V4.1 Flash Free"
       },
       "configuredModelId": "a19ce41b-7c93-4a74-b533-81d61d4377c7",
       "configuredAt": 1792334248837
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "opencode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "b986b8ae-15ae-403e-9cbf-2ab14c5561b0",
-      "configuredAt": 1792334248838
     },
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
@@ -484,38 +478,47 @@
     {
       "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
       "info": {
-        "id": "opencode/inkling-2-small-free",
-        "displayName": "opencode/Inkling 2 Small Free"
-      },
-      "configuredModelId": "dee67a96-4d2b-4674-95a4-47dd506f2a62",
-      "configuredAt": 1794750937283
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
-        "id": "opencode/longcat-2.5-free",
-        "displayName": "opencode/LongCat 2.5 Free"
-      },
-      "configuredModelId": "9ea8cf8f-060f-40cf-9e7f-c493bf923169",
-      "configuredAt": 1794750937283
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
-        "id": "opencode/minimax-m3.1-flash-free",
-        "displayName": "opencode/MiniMax M3.1 Flash Free"
-      },
-      "configuredModelId": "1c9506f6-d8e1-4875-a627-724c2ecdcd37",
-      "configuredAt": 1794750937283
-    },
-    {
-      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
-      "info": {
         "id": "opencode/hy4-flash-free",
         "displayName": "opencode/Hy4 flash Free"
       },
       "configuredModelId": "e09252f1-f86e-4515-b255-0912321a8945",
       "configuredAt": 1794828579435
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "dd7ccd98-f60d-46e2-be58-148e9a2ae118",
+      "configuredAt": 1796678590010
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "74505d0e-317b-481f-a2b5-98cd3a03e4f1",
+      "configuredAt": 1796678590011
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
+      },
+      "configuredModelId": "6d3684bc-b16d-4b54-a972-c80f62d85b26",
+      "configuredAt": 1796678590011
+    },
+    {
+      "providerId": "8ef9b8d3-6263-4fd6-adda-50680d629369",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "opencode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "22fac7a4-c127-453e-bab6-a334c000d8f2",
+      "configuredAt": 1796678590012
     }
   ],
   "backends": {
@@ -671,6 +674,7 @@
       "deepseek-v4.1-flash"
     ]
   },
+  "copilotPlusModelChoices": {},
   "connectors": [],
   "customConnectors": [],
   "autoAddActiveContentToContext": true,
@@ -679,6 +683,6 @@
   "autoIncludeTextSelection": false,
   "autoAddSelectionToContext": false,
   "_keychainVaultId": "490706fa",
-  "settingsVersion": 16,
+  "settingsVersion": 17,
   "miyoConnectionMode": "local"
 }

@@ -3,7 +3,7 @@ layout: page
 title: Astronomy
 permalink: /astronomy/
 ---
-[Podzimní obloha](astronomy/cz_podzimni_obloha)
+[Podzimní obloha](astronomy/cz_podzimni_obloha.md)
 
-[Zimní obloha](sections/astronomy/cz_zimni_obloha)
+[Zimní obloha](astronomy/cz_zimni_obloha.md)
 

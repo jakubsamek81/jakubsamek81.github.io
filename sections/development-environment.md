@@ -464,11 +464,11 @@ and `tasks.json` files are also needed in the `.vscode` folder.
 
 Hint: new file add using following icon.
 
-![New file icon in the Visual Studio Code Explorer view](sections/development-environment/20260926212129.png)
+![New file icon in the Visual Studio Code Explorer view](/sections/development-environment/20260926212129.png)
 
 Otherwise terminal could have problem to find new file and compile it.
 
-![Terminal error when a newly added source file cannot be found or compiled](sections/development-environment/20260926212231.png)
+![Terminal error when a newly added source file cannot be found or compiled](/sections/development-environment/20260926212231.png)
 
 ### 11.1 VS Code setup for web/Markdown development
 
