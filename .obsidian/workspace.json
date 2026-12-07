@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sections/development-environment/python_venv.md",
+                "file": "sections/astronomy/cz_podzimni_obloha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "python_venv"
+              "title": "cz_podzimni_obloha"
             }
           }
         ],
@@ -228,16 +228,19 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "6d609eb16b07a5fc",
+  "active": "c1961b191c9047c1",
   "lastOpenFiles": [
+    "_site/sections/astronomy/cz_podzimni_obloha.md",
+    "_site/sections/astronomy/cz_zimni_obloha.md",
+    "_site/sections/development-environment/python_venv.md",
+    "sections/development-environment.md",
+    "sections/development-environment/python_venv.md",
     "index.md",
     "sections/astronomy.md",
-    "sections/development-environment.md",
     "sections/markdown-workflow.md",
     "sections/git-and-github.md",
     "sections/links_and_leferences_in_md_and_html.md",
     "sections/astronomy/cz_podzimni_obloha.md",
-    "sections/development-environment/python_venv.md",
     "sections/astronomy/cz_zimni_obloha.md",
     "().md",
     "_site/().md",
@@ -258,11 +261,8 @@
     "_site/sections/Astronomy/CZ Hvězdný vývoj.md",
     "_site/sections/astronomy/EN History of calendar.md",
     "_site/sections/astronomy/EN History of calendar.html",
-    "_site/sections/astronomy/cz_zimni_obloha.md",
     "_site/sections/astronomy/cz_zimni_obloha.html",
-    "_site/sections/astronomy/cz_podzimni_obloha.md",
     "_site/sections/astronomy/cz_podzimni_obloha.html",
-    "_site/sections/astronomy/CZ Hvězdný vývoj.md",
     "_site/sections/astronomy/CZ Hvězdný vývoj.html",
     "_site/sections/astronomy/CZ Historie kalendáře.html",
     "_site/sections/astronomy",

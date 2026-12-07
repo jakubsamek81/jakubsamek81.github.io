@@ -1,4 +1,4 @@
- # Podzimní obloha
+# Podzimní obloha
 
 Orientační obrazec - asteristums - Pegasův čtverec:
 
