@@ -1,4 +1,5 @@
 # Podzimní obloha
+
 Orientační obrazec - asteristums - Pegasův čtverec:
 
 Scheat - Markab - Algenib - Sirrah (Alpheratz)
