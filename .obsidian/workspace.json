@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sections/astronomy.md",
+                "file": "sections/astronomy/cz_podzimni_obloha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "astronomy"
+              "title": "cz_podzimni_obloha"
             }
           },
           {
@@ -279,8 +279,8 @@
   },
   "active": "1672338e38b43200",
   "lastOpenFiles": [
-    "sections/astronomy/cz_podzimni_obloha.md",
     "sections/astronomy.md",
+    "sections/astronomy/cz_podzimni_obloha.md",
     "sections/astronomy/cz_zimni_obloha.md",
     "index.md",
     "_site/copilot/copilot-conversations/agent__review_project._Focus_on_link_between_main_index_file_and@20261207_222538.html",
